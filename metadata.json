@@ -1,0 +1,5 @@
+{
+  "name": "Copy of my website",
+  "description": "A fee calculator for MonCash withdrawals in Haiti. It helps users determine the exact amount to receive after fees, especially when trying to empty an account ('withdraw all'). Users can input their balance, and the app calculates MonCash fees, optional agent fees, and the net receivable amount.",
+  "requestFramePermissions": []
+}

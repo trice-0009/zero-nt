@@ -1,0 +1,21 @@
+{
+  "short_name": "Zero Net",
+  "name": "Zero Net MonCash Calculator",
+  "description": "A fee calculator for MonCash withdrawals in Haiti.",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/7jZ6C0R/zero-net-logo-circle.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://i.ibb.co/7jZ6C0R/zero-net-logo-circle.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#d52027",
+  "background_color": "#d52027"
+}
